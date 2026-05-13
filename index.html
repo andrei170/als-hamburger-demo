@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al's Hamburger Shop &middot; Downtown Green Bay's Original Burger Since 1934 &middot; 131 S. Washington St</title>
+<meta name="description" content="Al's Hamburger Shop has been the downtown Green Bay burger since 1934. Founded by Al Rank on Washington Street, run by the Rank family for 82 years, stewarded by the current ownership group since 2016. Original recipes, original counter, classic burger experience. 131 S. Washington St, Green Bay.">
+<meta property="og:title" content="Al's Hamburger Shop &middot; Downtown Green Bay's Original Burger Since 1934">
+<meta property="og:description" content="92 years on Washington Street. Founded by Al Rank in 1934. Cited by packers.com as a downtown Green Bay burger stop.">
+<meta property="og:type" content="restaurant.restaurant">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red: #b8232b;
+  --red-deep: #8a1a21;
+  --red-soft: #d44248;
+  --ink: #1a1614;
+  --ink-deep: #0d0a09;
+  --ink-soft: #4a3f3a;
+  --cream: #f4ebd9;
+  --bone: #ecdfc4;
+  --paper: #faf2e0;
+  --chrome: #c8c2b8;
+  --chrome-deep: #8f8a82;
+  --mustard: #d8a942;
+  --mustard-deep: #9c7a26;
+  --line: #d2c4a6;
+  --white: #ffffff;
+  --display: 'Bebas Neue', sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  color: var(--ink); background: var(--paper);
+  line-height: 1.6; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+.container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+
+.top-bar {
+  background: var(--ink-deep); color: var(--cream);
+  padding: 11px 0; text-align: center;
+  font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700;
+}
+.top-bar strong { color: var(--mustard); }
+.top-bar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.top-bar-tag { color: var(--mustard); }
+.top-bar-right { display: flex; gap: 18px; align-items: center; font-size: 11px; color: rgba(244, 235, 217, 0.78); letter-spacing: 0.12em; }
+.top-bar-right strong { color: var(--cream); }
+
+header {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--paper); padding: 18px 0;
+  border-bottom: 3px solid var(--red);
+}
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand {
+  color: var(--ink); font-family: var(--serif);
+  font-size: 32px; font-weight: 700; letter-spacing: 0.2px;
+  display: flex; flex-direction: column; line-height: 1;
+}
+.brand-name { color: var(--red); font-style: italic; }
+.brand-est {
+  font-family: var(--sans); font-size: 10px;
+  letter-spacing: 0.22em; color: var(--mustard-deep); font-weight: 700;
+  margin-top: 5px; text-transform: uppercase;
+}
+.nav-links { display: flex; gap: 28px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; align-items: center; }
+.nav-links a { color: var(--ink); transition: color 0.2s; }
+.nav-links a:hover { color: var(--red); }
+.visit-btn {
+  background: var(--red); color: var(--cream);
+  padding: 12px 24px; border-radius: 2px;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; transition: all 0.2s;
+  border: 2px solid var(--red); display: inline-block;
+}
+.visit-btn:hover { background: var(--red-deep); border-color: var(--red-deep); color: var(--cream); }
+@media (max-width: 980px) { .nav-links { display: none; } }
+
+/* HERO */
+.hero {
+  padding: 96px 0 100px;
+  background: linear-gradient(135deg, var(--paper) 0%, var(--bone) 100%);
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; top: -80px; right: -80px;
+  width: 620px; height: 620px;
+  background: radial-gradient(circle, rgba(184, 35, 43, 0.18) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero::after {
+  content: ''; position: absolute; bottom: -10%; left: -10%;
+  width: 480px; height: 480px;
+  background: radial-gradient(circle, rgba(26, 22, 20, 0.10), transparent 65%);
+  filter: blur(60px); pointer-events: none;
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1.2fr 1fr;
+  gap: 64px; align-items: center; position: relative; z-index: 2;
+}
+@media (max-width: 980px) { .hero-grid { grid-template-columns: 1fr; gap: 48px; } }
+.hero-eyebrow {
+  display: inline-block; padding: 7px 16px;
+  background: var(--ink); color: var(--cream);
+  font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
+  margin-bottom: 28px; border-radius: 2px;
+}
+.hero h1 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(42px, 6vw, 76px); line-height: 1.02; color: var(--ink);
+  margin-bottom: 28px; letter-spacing: -0.015em;
+}
+.hero h1 em { color: var(--red); font-style: italic; }
+.hero-sub {
+  font-size: 19px; color: var(--ink-soft);
+  margin-bottom: 36px; max-width: 580px; line-height: 1.55;
+}
+.hero-features {
+  display: flex; gap: 22px; margin-bottom: 38px; flex-wrap: wrap;
+}
+.hero-feature {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 700; color: var(--ink);
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+.hero-feature::before {
+  content: '\2713'; color: var(--red); font-weight: 700; font-size: 16px;
+}
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.cta-btn {
+  background: var(--red); color: var(--cream);
+  padding: 16px 30px; border-radius: 2px;
+  font-size: 13px; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; transition: all 0.2s;
+  border: 2px solid var(--red); display: inline-block;
+}
+.cta-btn:hover { background: var(--red-deep); border-color: var(--red-deep); color: var(--cream); }
+.cta-btn.alt {
+  background: transparent; color: var(--ink); border-color: var(--ink);
+}
+.cta-btn.alt:hover { background: var(--ink); color: var(--cream); }
+
+.hero-vis {
+  aspect-ratio: 4/5;
+  background: linear-gradient(155deg, var(--red) 0%, var(--red-deep) 55%, var(--ink) 100%);
+  border-radius: 4px; padding: 50px 40px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; position: relative;
+  box-shadow: 0 36px 80px rgba(26, 22, 20, 0.42);
+}
+.hero-vis::before {
+  content: ''; position: absolute; inset: 16px;
+  border: 2px solid rgba(200, 194, 184, 0.32); border-radius: 2px;
+}
+.hero-vis-yr {
+  font-family: var(--display); color: var(--chrome);
+  font-size: 130px; line-height: 0.9; letter-spacing: 4px;
+  position: relative;
+}
+.hero-vis-text {
+  font-family: var(--serif); color: var(--cream);
+  font-size: 22px; margin-top: 22px; font-style: italic;
+  position: relative;
+}
+.hero-vis-rule {
+  width: 60px; height: 2px; background: var(--chrome);
+  margin: 22px auto 18px; position: relative;
+}
+.hero-vis-mark {
+  font-family: var(--sans); font-size: 11px;
+  letter-spacing: 0.28em; color: var(--chrome); font-weight: 700;
+  text-transform: uppercase; position: relative;
+}
+.hero-vis-sub {
+  font-family: var(--sans); font-size: 10px;
+  letter-spacing: 0.22em; color: rgba(244, 235, 217, 0.74);
+  margin-top: 8px; text-transform: uppercase; position: relative;
+}
+
+/* TRUST BAND */
+.trust {
+  background: var(--white); padding: 60px 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.trust-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 32px; text-align: center;
+}
+@media (max-width: 768px) { .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; } }
+.trust-item .num {
+  font-family: var(--serif); font-size: 48px; font-weight: 700;
+  color: var(--red); display: block; line-height: 1;
+  font-style: italic;
+}
+.trust-item .lbl {
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-soft); margin-top: 12px; font-weight: 700;
+}
+
+section { padding: 100px 0; }
+.section-header { text-align: center; max-width: 780px; margin: 0 auto 56px; }
+.section-eyebrow {
+  display: inline-block; padding: 6px 14px;
+  background: var(--bone); color: var(--ink);
+  font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+  margin-bottom: 20px; border-radius: 2px;
+}
+.section-title {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(34px, 4.6vw, 56px); line-height: 1.05; color: var(--ink);
+  margin-bottom: 18px; letter-spacing: -0.015em;
+}
+.section-title em { font-style: italic; color: var(--red); }
+.section-sub { font-size: 17px; color: var(--ink-soft); line-height: 1.6; }
+
+/* MENU GRID */
+.menu-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+@media (max-width: 1000px) { .menu-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .menu-grid { grid-template-columns: 1fr; } }
+.menu-item {
+  background: var(--white); border-radius: 4px; overflow: hidden;
+  border: 1px solid var(--line); transition: all 0.3s;
+}
+.menu-item:hover { border-color: var(--red); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(26, 22, 20, 0.12); }
+.menu-item.featured { border: 2px solid var(--red); }
+.menu-item.featured:hover { border-color: var(--red-deep); }
+.menu-vis {
+  aspect-ratio: 4/3; position: relative;
+  background: linear-gradient(135deg, var(--bone) 0%, var(--paper) 100%);
+  display: flex; align-items: center; justify-content: center;
+  border-bottom: 1px solid var(--line);
+}
+.menu-vis.red-bg { background: linear-gradient(135deg, var(--red) 0%, var(--red-deep) 100%); }
+.menu-vis.ink-bg { background: linear-gradient(135deg, var(--ink) 0%, var(--ink-deep) 100%); }
+.menu-vis.chrome-bg { background: linear-gradient(135deg, var(--chrome) 0%, var(--chrome-deep) 100%); }
+.menu-vis.mustard-bg { background: linear-gradient(135deg, var(--mustard) 0%, var(--mustard-deep) 100%); }
+.menu-vis-letter {
+  font-family: var(--display); font-size: 92px; color: var(--cream);
+  letter-spacing: 3px; line-height: 1;
+}
+.menu-vis.chrome-bg .menu-vis-letter { color: var(--ink); }
+.menu-vis.mustard-bg .menu-vis-letter { color: var(--ink); }
+.menu-vis-tag {
+  position: absolute; top: 14px; right: 14px;
+  background: var(--mustard); color: var(--ink);
+  padding: 5px 11px; border-radius: 2px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
+}
+.menu-vis-tag.signature { background: var(--cream); color: var(--red); }
+.menu-body { padding: 26px; }
+.menu-name {
+  font-family: var(--serif); font-size: 24px; font-weight: 700;
+  color: var(--ink); margin-bottom: 8px; line-height: 1.15;
+}
+.menu-name em { font-style: italic; color: var(--red); }
+.menu-desc { font-size: 14px; color: var(--ink-soft); margin-bottom: 18px; line-height: 1.55; }
+.menu-foot {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: 16px; border-top: 1px solid var(--line);
+}
+.menu-price {
+  font-family: var(--serif); font-size: 20px; font-weight: 700;
+  color: var(--red); font-style: italic;
+}
+.menu-cat {
+  font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--mustard-deep); font-weight: 700;
+}
+
+/* HERITAGE (Al Rank founder) */
+.heritage { background: var(--ink); color: var(--cream); }
+.heritage-grid {
+  display: grid; grid-template-columns: 1fr 1.25fr;
+  gap: 64px; align-items: center;
+}
+@media (max-width: 980px) { .heritage-grid { grid-template-columns: 1fr; gap: 40px; } }
+.heritage-vis {
+  aspect-ratio: 4/5;
+  background: linear-gradient(160deg, var(--chrome) 0%, var(--chrome-deep) 100%);
+  border-radius: 4px; padding: 48px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; box-shadow: 0 22px 56px rgba(0,0,0,0.36);
+  color: var(--ink); position: relative;
+}
+.heritage-vis::before {
+  content: ''; position: absolute; inset: 16px;
+  border: 2px solid rgba(26, 22, 20, 0.24); border-radius: 2px;
+}
+.heritage-vis-yr {
+  font-family: var(--display); font-size: 140px; line-height: 0.9;
+  letter-spacing: 4px; position: relative;
+}
+.heritage-vis-text {
+  font-family: var(--serif); font-size: 22px; margin-top: 18px;
+  font-style: italic; position: relative;
+}
+.heritage-vis-rule {
+  width: 60px; height: 2px; background: var(--ink);
+  margin: 24px 0 16px; position: relative;
+}
+.heritage-vis-sub {
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  font-weight: 700; position: relative;
+}
+.heritage-content .section-eyebrow {
+  background: rgba(200, 194, 184, 0.18); color: var(--chrome);
+}
+.heritage h2 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(34px, 4.5vw, 54px); line-height: 1.06;
+  margin-bottom: 26px; letter-spacing: -0.015em; color: var(--cream);
+}
+.heritage h2 em { color: var(--red-soft); font-style: italic; }
+.heritage p {
+  font-size: 17px; color: rgba(244, 235, 217, 0.86);
+  margin-bottom: 18px; line-height: 1.7;
+}
+.heritage p strong { color: var(--cream); font-weight: 700; }
+.heritage-quote {
+  font-family: var(--serif); font-style: italic;
+  font-size: 21px; color: var(--mustard); padding: 28px 0;
+  border-top: 1px solid rgba(216, 169, 66, 0.32);
+  border-bottom: 1px solid rgba(216, 169, 66, 0.32);
+  margin: 32px 0 18px; line-height: 1.5;
+}
+.heritage-attr {
+  font-size: 13px; color: rgba(244, 235, 217, 0.62);
+  letter-spacing: 0.04em;
+}
+
+/* GEORGE RANK / SECOND GENERATION */
+.george { background: var(--paper); }
+.george-grid {
+  display: grid; grid-template-columns: 1.25fr 1fr;
+  gap: 64px; align-items: center;
+}
+@media (max-width: 980px) { .george-grid { grid-template-columns: 1fr; gap: 40px; } }
+.george h2 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; color: var(--ink);
+  margin-bottom: 24px; letter-spacing: -0.015em;
+}
+.george h2 em { font-style: italic; color: var(--red); }
+.george p {
+  font-size: 17px; color: var(--ink-soft); line-height: 1.7; margin-bottom: 18px;
+}
+.george p strong { color: var(--ink); font-weight: 700; }
+.george-vis {
+  aspect-ratio: 4/5;
+  background: linear-gradient(160deg, var(--red) 0%, var(--red-deep) 70%, var(--ink) 100%);
+  border-radius: 4px; padding: 48px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; box-shadow: 0 22px 56px rgba(26, 22, 20, 0.32);
+  color: var(--cream); position: relative;
+}
+.george-vis::before {
+  content: ''; position: absolute; inset: 16px;
+  border: 2px solid rgba(200, 194, 184, 0.32); border-radius: 2px;
+}
+.george-vis-yr {
+  font-family: var(--display); font-size: 140px; line-height: 0.9;
+  letter-spacing: 4px; position: relative; color: var(--chrome);
+}
+.george-vis-text {
+  font-family: var(--serif); font-size: 22px; margin-top: 18px;
+  font-style: italic; position: relative; color: var(--cream);
+}
+.george-vis-rule {
+  width: 60px; height: 2px; background: var(--chrome);
+  margin: 24px 0 16px; position: relative;
+}
+.george-vis-sub {
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  font-weight: 700; position: relative; color: var(--chrome);
+}
+
+/* TIMELINE */
+.timeline-section { background: var(--bone); }
+.timeline-card {
+  background: var(--white); border: 1px solid var(--line); border-radius: 4px;
+  padding: 44px 40px; max-width: 920px; margin: 0 auto;
+}
+.timeline-title {
+  font-family: var(--serif); font-style: italic; font-size: 22px;
+  color: var(--red); margin-bottom: 28px; font-weight: 600; text-align: center;
+}
+.timeline-row {
+  display: grid; grid-template-columns: 130px 1fr;
+  gap: 26px; padding: 20px 0;
+  border-bottom: 1px solid var(--bone);
+}
+.timeline-row:last-child { border-bottom: none; }
+.timeline-row .year {
+  font-family: var(--display); font-size: 30px; color: var(--red);
+  letter-spacing: 0.05em; line-height: 1.1;
+}
+.timeline-row .desc {
+  font-size: 15px; color: var(--ink-soft); line-height: 1.65;
+}
+.timeline-row .desc strong { color: var(--ink); font-weight: 700; }
+@media (max-width: 640px) {
+  .timeline-row { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
+  .timeline-row .year { font-size: 26px; }
+}
+
+/* 2016 STEWARD TRANSITION (honest framing block) */
+.steward { background: var(--paper); padding: 80px 0; }
+.steward-card {
+  max-width: 980px; margin: 0 auto;
+  background: var(--white); border: 1px solid var(--line); border-left: 4px solid var(--red);
+  border-radius: 4px; padding: 48px 52px;
+}
+.steward-card .section-eyebrow { margin-bottom: 18px; }
+.steward-card h3 {
+  font-family: var(--serif); font-size: clamp(26px, 3vw, 36px); font-weight: 700;
+  color: var(--ink); margin-bottom: 18px; line-height: 1.2;
+}
+.steward-card h3 em { font-style: italic; color: var(--red); }
+.steward-card p {
+  font-size: 16.5px; color: var(--ink-soft); line-height: 1.75; margin-bottom: 14px;
+}
+.steward-card p strong { color: var(--ink); font-weight: 600; }
+.steward-list {
+  margin-top: 24px; padding: 24px 28px; background: var(--paper);
+  border-radius: 2px; border-left: 2px solid var(--mustard);
+}
+.steward-list-title {
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--mustard-deep); font-weight: 700; margin-bottom: 14px;
+}
+.steward-list ul { list-style: none; }
+.steward-list li {
+  font-size: 14.5px; color: var(--ink-soft); padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.steward-list li:last-child { border-bottom: none; }
+.steward-list li strong { color: var(--ink); font-weight: 700; }
+
+/* AWARDS + PRESS */
+.press { background: var(--cream); }
+.press-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+@media (max-width: 900px) { .press-grid { grid-template-columns: 1fr; } }
+.press-card {
+  background: var(--white); padding: 36px 32px;
+  border: 1px solid var(--line); border-radius: 4px;
+  border-top: 4px solid var(--red);
+}
+.press-card .press-source {
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--mustard-deep); font-weight: 700; margin-bottom: 12px;
+}
+.press-card h4 {
+  font-family: var(--serif); font-size: 22px; font-weight: 700;
+  color: var(--ink); margin-bottom: 14px; line-height: 1.3;
+}
+.press-card p {
+  font-size: 15px; color: var(--ink-soft); line-height: 1.65; margin-bottom: 14px;
+}
+.press-card .press-year {
+  font-family: var(--display); font-size: 28px; color: var(--red);
+  letter-spacing: 2px;
+}
+
+/* DOWNTOWN HERITAGE */
+.downtown { background: var(--bone); }
+.downtown-grid {
+  display: grid; grid-template-columns: 1fr 1.2fr;
+  gap: 60px; align-items: center;
+}
+@media (max-width: 980px) { .downtown-grid { grid-template-columns: 1fr; gap: 40px; } }
+.downtown h2 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(32px, 4.2vw, 52px); line-height: 1.05; color: var(--ink);
+  margin-bottom: 24px; letter-spacing: -0.015em;
+}
+.downtown h2 em { font-style: italic; color: var(--red); }
+.downtown p {
+  font-size: 17px; color: var(--ink-soft); line-height: 1.7; margin-bottom: 18px;
+}
+.downtown p strong { color: var(--ink); }
+.downtown-vis {
+  aspect-ratio: 1/1;
+  background: linear-gradient(155deg, var(--mustard) 0%, var(--mustard-deep) 70%, var(--ink) 100%);
+  border-radius: 4px; padding: 48px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  box-shadow: 0 26px 56px rgba(26, 22, 20, 0.34);
+  position: relative; overflow: hidden;
+}
+.downtown-vis::before {
+  content: ''; position: absolute; inset: 20px;
+  border: 1px solid rgba(244, 235, 217, 0.32); pointer-events: none;
+}
+.downtown-vis-tag {
+  position: relative;
+  color: var(--cream); font-size: 11px; letter-spacing: 0.22em;
+  text-transform: uppercase; font-weight: 700;
+}
+.downtown-vis-mid { position: relative; }
+.downtown-vis-mid h3 {
+  font-family: var(--serif); font-style: italic; font-weight: 600;
+  color: var(--cream); font-size: clamp(30px, 3.4vw, 46px); line-height: 1.1;
+}
+.downtown-vis-mid h3 strong { color: var(--ink-deep); font-style: normal; font-weight: 700; }
+.downtown-vis-rule { width: 60px; height: 2px; background: var(--cream); margin: 22px 0; position: relative; }
+.downtown-vis-mid p { color: rgba(244, 235, 217, 0.86); font-size: 14px; line-height: 1.6; max-width: 320px; position: relative; }
+.downtown-vis-base { position: relative; display: flex; gap: 28px; }
+.downtown-vis-stat .num { font-family: var(--display); font-size: 42px; color: var(--cream); line-height: 1; }
+.downtown-vis-stat .lbl { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(244, 235, 217, 0.74); margin-top: 6px; font-weight: 600; }
+
+/* PACKERS GAMEDAY WALKING DISTANCE */
+.gameday { background: var(--ink-deep); color: var(--cream); position: relative; }
+.gameday::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, transparent, var(--mustard), transparent);
+}
+.gameday-grid {
+  display: grid; grid-template-columns: 1.2fr 1fr;
+  gap: 64px; align-items: center;
+}
+@media (max-width: 980px) { .gameday-grid { grid-template-columns: 1fr; gap: 40px; } }
+.gameday-content .section-eyebrow {
+  background: rgba(216, 169, 66, 0.18); color: var(--mustard);
+}
+.gameday h2 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(34px, 4.4vw, 52px); line-height: 1.05;
+  margin-bottom: 26px; color: var(--cream);
+}
+.gameday h2 em { color: var(--mustard); font-style: italic; }
+.gameday p {
+  font-size: 17px; color: rgba(244, 235, 217, 0.86);
+  margin-bottom: 18px; line-height: 1.7;
+}
+.gameday p strong { color: var(--cream); font-weight: 700; }
+.gameday-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 24px; margin-top: 28px; }
+.gameday-list-item { display: flex; gap: 12px; font-size: 14px; color: rgba(244, 235, 217, 0.88); line-height: 1.5; }
+.gameday-list-item::before { content: '\2713'; color: var(--mustard); font-weight: 700; flex-shrink: 0; }
+@media (max-width: 640px) { .gameday-list { grid-template-columns: 1fr; } }
+.gameday-vis {
+  aspect-ratio: 1/1;
+  background: linear-gradient(155deg, var(--red) 0%, var(--red-deep) 70%, var(--ink) 100%);
+  border-radius: 4px; padding: 48px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  box-shadow: 0 26px 56px rgba(0,0,0,0.42);
+  position: relative; overflow: hidden;
+}
+.gameday-vis::before {
+  content: ''; position: absolute; inset: 20px;
+  border: 1px solid rgba(200, 194, 184, 0.32); pointer-events: none;
+}
+.gameday-vis-tag {
+  position: relative;
+  color: var(--chrome); font-size: 11px; letter-spacing: 0.22em;
+  text-transform: uppercase; font-weight: 700;
+}
+.gameday-vis-mid { position: relative; }
+.gameday-vis-mid h3 {
+  font-family: var(--serif); font-style: italic; font-weight: 600;
+  color: var(--cream); font-size: clamp(30px, 3.4vw, 46px); line-height: 1.1;
+}
+.gameday-vis-rule { width: 60px; height: 2px; background: var(--chrome); margin: 22px 0; position: relative; }
+.gameday-vis-mid p { color: rgba(244, 235, 217, 0.78); font-size: 14px; line-height: 1.6; max-width: 320px; position: relative; }
+.gameday-vis-base { position: relative; display: flex; gap: 28px; }
+.gameday-vis-stat .num { font-family: var(--display); font-size: 42px; color: var(--chrome); line-height: 1; }
+.gameday-vis-stat .lbl { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(244, 235, 217, 0.62); margin-top: 6px; font-weight: 600; }
+
+/* WISCONSIN BURGER COMPARISON */
+.compare { background: var(--paper); }
+.compare-table {
+  background: var(--white); border: 1px solid var(--line); border-radius: 4px;
+  overflow: hidden; margin-top: 30px;
+}
+.compare-row {
+  display: grid; grid-template-columns: 1.4fr repeat(4, 1fr);
+  border-bottom: 1px solid var(--line);
+}
+.compare-row:last-child { border-bottom: none; }
+.compare-row.head {
+  background: var(--ink); color: var(--cream);
+}
+.compare-cell {
+  padding: 16px 18px; font-size: 14px; color: var(--ink-soft);
+  border-right: 1px solid var(--line);
+  display: flex; align-items: center;
+}
+.compare-cell:last-child { border-right: none; }
+.compare-row.head .compare-cell {
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  font-weight: 700; color: var(--cream); border-right-color: rgba(244, 235, 217, 0.14);
+}
+.compare-cell.als { background: rgba(184, 35, 43, 0.08); color: var(--ink); font-weight: 700; }
+.compare-cell strong { color: var(--ink); font-weight: 700; }
+@media (max-width: 880px) {
+  .compare-row { grid-template-columns: 1.2fr repeat(4, 1fr); }
+  .compare-cell { padding: 12px 10px; font-size: 12.5px; }
+}
+
+/* VISIT */
+.visit-section { background: var(--bone); }
+.visit-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+@media (max-width: 980px) { .visit-grid { grid-template-columns: 1fr; } }
+.visit-card {
+  background: var(--white); padding: 36px 30px; border-radius: 4px;
+  border: 1px solid var(--line);
+}
+.visit-card h4 {
+  font-family: var(--serif); font-size: 22px; font-weight: 700;
+  color: var(--ink); margin-bottom: 8px;
+}
+.visit-card .eyebrow-mini {
+  font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--mustard-deep); font-weight: 700; margin-bottom: 14px;
+}
+.visit-card p, .visit-card li {
+  font-size: 15px; color: var(--ink-soft); line-height: 1.65;
+}
+.visit-card ul { list-style: none; }
+.visit-card li { padding: 4px 0; }
+.visit-card strong { color: var(--ink); font-weight: 600; }
+
+/* TESTIMONIALS */
+.testimonials { background: var(--white); }
+.testi-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+@media (max-width: 980px) { .testi-grid { grid-template-columns: 1fr; } }
+.testi {
+  background: var(--paper); padding: 32px; border-radius: 4px;
+  border-left: 4px solid var(--mustard);
+}
+.testi-stars { color: var(--mustard); font-size: 17px; letter-spacing: 2px; margin-bottom: 14px; }
+.testi-quote {
+  font-family: var(--serif); font-size: 18px; font-style: italic;
+  color: var(--ink); margin-bottom: 18px; line-height: 1.5;
+}
+.testi-author { font-size: 13px; color: var(--ink-soft); }
+.testi-author strong { color: var(--ink); display: block; font-style: normal; margin-bottom: 2px; font-weight: 700; }
+
+/* FINAL CTA */
+.final-cta {
+  background: linear-gradient(135deg, var(--red) 0%, var(--red-deep) 55%, var(--ink) 100%);
+  color: var(--cream); text-align: center; padding: 110px 0;
+}
+.final-cta h2 {
+  font-family: var(--serif); font-weight: 700;
+  font-size: clamp(36px, 5vw, 58px); line-height: 1.06;
+  margin-bottom: 22px; letter-spacing: -0.015em;
+}
+.final-cta h2 em { color: var(--mustard); font-style: italic; }
+.final-cta p {
+  font-size: 18px; color: rgba(244, 235, 217, 0.92);
+  max-width: 640px; margin: 0 auto 36px;
+}
+.final-actions {
+  display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
+}
+.final-actions .cta-btn {
+  background: var(--mustard); color: var(--ink-deep); border-color: var(--mustard);
+}
+.final-actions .cta-btn:hover { background: var(--cream); border-color: var(--cream); color: var(--ink-deep); }
+.final-actions .cta-btn.alt {
+  background: transparent; color: var(--cream); border-color: var(--cream);
+}
+.final-actions .cta-btn.alt:hover { background: var(--cream); color: var(--red); border-color: var(--cream); }
+
+footer { background: var(--ink-deep); color: rgba(244, 235, 217, 0.74); padding: 64px 0 28px; }
+.foot-grid {
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px; margin-bottom: 44px;
+}
+@media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+@media (max-width: 540px) { .foot-grid { grid-template-columns: 1fr; } }
+footer h5 {
+  color: var(--mustard); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  margin-bottom: 16px; font-weight: 700;
+}
+footer ul { list-style: none; }
+footer li { margin-bottom: 8px; font-size: 14px; line-height: 1.6; }
+.foot-bottom {
+  border-top: 1px solid rgba(244, 235, 217, 0.12); padding-top: 26px;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px; font-size: 12px;
+}
+.foot-brand {
+  font-family: var(--serif); font-size: 30px; font-weight: 700;
+  color: var(--cream); margin-bottom: 4px;
+}
+.foot-brand em { color: var(--red-soft); font-style: italic; }
+.foot-est {
+  font-size: 10px; letter-spacing: 0.24em; color: var(--mustard);
+  margin-bottom: 16px; font-weight: 700;
+}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <span class="top-bar-tag">Downtown Green Bay's original burger since 1934</span>
+    <div class="top-bar-right">
+      <span><strong>131 S. Washington St</strong> &middot; Green Bay</span>
+      <span>Cited by packers.com Lambeau dining guide</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="brand">
+      <span><span class="brand-name">Al's</span> Hamburger Shop</span>
+      <span class="brand-est">Downtown Green Bay &middot; Est. 1934</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#menu">Menu</a>
+      <a href="#al-rank">Al Rank, Founder</a>
+      <a href="#downtown">Downtown</a>
+      <a href="#gameday">Packers Gameday</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a href="#visit" class="visit-btn">Visit Today</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-eyebrow">Founded 1934 &middot; Washington Street &middot; Downtown Green Bay</div>
+      <h1>Ninety-two years of downtown Green Bay's <em>original burger.</em></h1>
+      <p class="hero-sub">Al Rank opened Al's Hamburger Shop on Washington Street in 1934. His son George took over in 1960. The Rank family ran the counter for 82 years. Since 2016, a steward ownership group has kept the original recipes, the same Washington Street address, and the classic burger experience intact. Cited by packers.com as a downtown Green Bay burger stop.</p>
+      <div class="hero-features">
+        <div class="hero-feature">Founded by Al Rank in 1934</div>
+        <div class="hero-feature">131 S. Washington Street</div>
+        <div class="hero-feature">Walking distance from downtown</div>
+      </div>
+      <div class="hero-actions">
+        <a href="#menu" class="cta-btn">See the Menu</a>
+        <a href="#visit" class="cta-btn alt">Plan a Visit</a>
+      </div>
+    </div>
+    <div class="hero-vis">
+      <div class="hero-vis-yr">1934</div>
+      <div class="hero-vis-text">Downtown Green Bay's original burger.</div>
+      <div class="hero-vis-rule"></div>
+      <div class="hero-vis-mark">Al's Hamburger Shop &middot; Washington St</div>
+      <div class="hero-vis-sub">92 Years &middot; Original Recipes</div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="container trust-grid">
+    <div class="trust-item">
+      <span class="num">92</span>
+      <div class="lbl">Years on Washington Street</div>
+    </div>
+    <div class="trust-item">
+      <span class="num">1934</span>
+      <div class="lbl">Founded by Al Rank</div>
+    </div>
+    <div class="trust-item">
+      <span class="num">82</span>
+      <div class="lbl">Years of Rank family operation</div>
+    </div>
+    <div class="trust-item">
+      <span class="num">90+</span>
+      <div class="lbl">Year anniversary covered by Business News, 2024</div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">The Menu</div>
+      <h2 class="section-title">The Al's burger. <em>And the diner lineup around it.</em></h2>
+      <p class="section-sub">Flat-top grill, fryer, breakfast line, soup pot. The menu has not chased trends in nine decades and that is the whole point. Six anchors carry the counter. Everything else gets built around them.</p>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-item featured">
+        <div class="menu-vis red-bg">
+          <div class="menu-vis-letter">AH</div>
+          <div class="menu-vis-tag signature">Signature</div>
+        </div>
+        <div class="menu-body">
+          <div class="menu-name">The Original <em>Al's Hamburger</em></div>
+          <div class="menu-desc">Fresh patty on the flat top, the way Al Rank put it on the menu in 1934. Single, double, or triple. Toppings to order. The downtown Green Bay burger every other Washington Street burger has been measured against for 92 years.</div>
+          <div class="menu-foot">
+            <span class="menu-price">Market</span>
+            <span class="menu-cat">All Day</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-vis ink-bg">
+          <div class="menu-vis-letter">CB</div>
+          <div class="menu-vis-tag">House made</div>
+        </div>
+        <div class="menu-body">
+          <div class="menu-name">Cheeseburger</div>
+          <div class="menu-desc">The original Al's patty with American on top. The way the counter has built it since 1934. Single, double, triple. Ask for grilled onions if that is your line.</div>
+          <div class="menu-foot">
+            <span class="menu-price">Market</span>
+            <span class="menu-cat">All Day</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-vis mustard-bg">
+          <div class="menu-vis-letter">BR</div>
+        </div>
+        <div class="menu-body">
+          <div class="menu-name">Breakfast Plate</div>
+          <div class="menu-desc">Eggs, hash browns, toast, bacon or sausage. The kind of breakfast that built downtown Green Bay before noon for nine decades. Served fast, served hot, no garnish.</div>
+          <div class="menu-foot">
+            <span class="menu-price">Market</span>
+            <span class="menu-cat">Morning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-vis chrome-bg">
+          <div class="menu-vis-letter">FF</div>
+        </div>
+        <div class="menu-body">
+          <div class="menu-name">Fries &amp; Onion Rings</div>
+          <div class="menu-desc">Cut, fried, salted. The side that has been next to the Al's burger basket since the original counter. Onion rings if you want the diner classic finish.</div>
+          <div class="menu-foot">
+            <span class="menu-price">Market</span>
+            <span class="menu-cat">All Day</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-vis red-bg">
+          <div class="menu-vis-letter">CD</div>
+          <div class="menu-vis-tag">Counter classic</div>
+        </div>
+        <div class="menu-body">
+          <div class="menu-name">Chili Dog</div>
+          <div class="menu-desc">Hot dog, house chili, mustard, onions. The kind of counter order that goes on the same ticket as a single Al's and a soda. Lunch-line core.</div>
+          <div class="menu-foot">
+            <span class="menu-price">Market</span>
+            <span class="menu-cat">Lunch</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <div class="menu-vis ink-bg">
+          <div class="menu-vis-letter">SO</div>
+          <div class="menu-vis-tag">Daily</div>
+        </div>
+        <div class="menu-body">
+          <div class="menu-name">Homemade Soups &amp; Sandwiches</div>
+          <div class="menu-desc">Rotated daily from the kitchen. Tuna salad, BLT, grilled cheese, patty melt. The counter classics that have been on the Al's board since the Rank family ran the line.</div>
+          <div class="menu-foot">
+            <span class="menu-price">Market</span>
+            <span class="menu-cat">All Day</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="al-rank" class="heritage">
+  <div class="container heritage-grid">
+    <div class="heritage-vis">
+      <div class="heritage-vis-yr">1934</div>
+      <div class="heritage-vis-text">Al Rank opens the counter on Washington Street.</div>
+      <div class="heritage-vis-rule"></div>
+      <div class="heritage-vis-sub">Downtown Green Bay &middot; The Original</div>
+    </div>
+    <div class="heritage-content">
+      <div class="section-eyebrow">Al Rank, Founder</div>
+      <h2>Al Rank opened the counter on Washington Street in <em>1934.</em></h2>
+      <p>The story starts with <strong>Al Rank</strong>, a Green Bay operator who opened a small burger counter on South Washington Street in 1934. Downtown Green Bay was a different city then. Washington Street was the spine of it, and Al's became the spot where you stopped between shifts, between meetings, and before games. The burger was simple. The counter was always running. The line for lunch became a Green Bay habit.</p>
+      <p>For the first twenty-six years, Al ran the counter himself. The burger, the recipe, and the address never moved. The neighborhood changed around the building. Al's did not.</p>
+      <p>What made the counter survive past the average burger spot was the simplicity. A fresh patty, a flat top, a bun, toppings to order. Al's did not chase the drive-in era and did not become a chain. It stayed a downtown Green Bay counter, on Washington Street, open through the lunch rush.</p>
+      <div class="heritage-quote">"Al's Hamburger Shop is one of those places that has anchored downtown Green Bay for so long that the city would feel different without it."</div>
+      <div class="heritage-attr">The Business News, Green Bay (2024 90th-anniversary feature)</div>
+    </div>
+  </div>
+</section>
+
+<section id="george" class="george">
+  <div class="container george-grid">
+    <div>
+      <div class="section-eyebrow">George Rank, Second Generation</div>
+      <h2>George Rank took over in <em>1960.</em> The Rank family ran the counter through 2016.</h2>
+      <p>In 1960, Al's son <strong>George Rank</strong> stepped behind the counter and took over the operation. The same patty. The same flat top. The same Washington Street address. The Rank line continued for another fifty-six years.</p>
+      <p>Under George, Al's became the downtown Green Bay institution it is today. The counter served the lunch crowd from the courthouse, the bankers and clerks from the downtown corridor, the construction crews working the Bay, and the families who'd been ordering the same single-with-onions for two and three generations.</p>
+      <p><strong>The Rank family operated Al's Hamburger Shop for 82 consecutive years, from Al's opening in 1934 through George's final season in 2016.</strong> The burger Al put on the menu in 1934 is the same burger George served in 2016. That is the whole point of a counter that does not change.</p>
+    </div>
+    <div class="george-vis">
+      <div class="george-vis-yr">1960</div>
+      <div class="george-vis-text">George Rank takes the line.</div>
+      <div class="george-vis-rule"></div>
+      <div class="george-vis-sub">Second Generation &middot; 56 Years</div>
+    </div>
+  </div>
+</section>
+
+<section class="timeline-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">The Al's timeline</div>
+      <h2 class="section-title">Ninety-two years on Washington Street, <em>in order.</em></h2>
+    </div>
+
+    <div class="timeline-card">
+      <div class="timeline-title">From Al Rank's counter to the current stewardship.</div>
+
+      <div class="timeline-row">
+        <div class="year">1934</div>
+        <div class="desc"><strong>Al Rank</strong> opens Al's Hamburger Shop on South Washington Street in downtown Green Bay. The original burger goes on the counter. The address has been the same since.</div>
+      </div>
+
+      <div class="timeline-row">
+        <div class="year">1960</div>
+        <div class="desc"><strong>Al's son George Rank</strong> takes over the operation. The Rank family runs the counter for another fifty-six years. The recipe does not change.</div>
+      </div>
+
+      <div class="timeline-row">
+        <div class="year">2016</div>
+        <div class="desc"><strong>The Rank family ends 82 years of operation.</strong> Michael Wirz purchases the building and the rights to the Al's name with a 5-person ownership group. Original recipes and operations remain in place.</div>
+      </div>
+
+      <div class="timeline-row">
+        <div class="year">2019</div>
+        <div class="desc"><strong>Wirz steps aside.</strong> The remaining ownership group continues to steward the brand, with the same Washington Street address and the original burger experience intact.</div>
+      </div>
+
+      <div class="timeline-row">
+        <div class="year">2024</div>
+        <div class="desc"><strong>The Business News</strong> covers the 90-year anniversary of Al's Hamburger Shop, the downtown Green Bay counter that has outlasted nearly every other 1930s-era restaurant in the city.</div>
+      </div>
+
+      <div class="timeline-row">
+        <div class="year">Today</div>
+        <div class="desc"><strong>The Al's Hamburger Shop ownership group</strong> continues the original recipes, the original counter, and the same 131 S. Washington Street address. Ninety-two years and counting.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="steward" class="steward">
+  <div class="container">
+    <div class="steward-card">
+      <div class="section-eyebrow">A note on the ownership</div>
+      <h3>The Rank family founded and ran Al's <em>1934 to 2016.</em> A steward group has kept the counter going since.</h3>
+      <p>Al's Hamburger Shop was founded by <strong>Al Rank in 1934</strong> and operated by the Rank family for 82 years, with Al's son <strong>George Rank</strong> taking over in 1960. In 2016, the Rank family transitioned the business. Michael Wirz purchased the building and the rights to the Al's name, alongside a 5-person ownership group and a holding entity. In 2019, Wirz stepped aside, and the remaining steward group has continued operating the restaurant since.</p>
+      <p>The current ownership group are not founders and not Rank-family heirs. They are stewards of the brand Al Rank built, and the counter operates today with the original recipes, the original Washington Street address, and the classic burger experience intact. Transparent operator continuity is, in our view, the right way to talk about a 92-year diner whose recipes and address have outlasted three generations of ownership.</p>
+      <div class="steward-list">
+        <div class="steward-list-title">Operator history at a glance</div>
+        <ul>
+          <li><strong>1934 to 1960:</strong> Al Rank, founder. 26 years.</li>
+          <li><strong>1960 to 2016:</strong> George Rank, second generation. 56 years.</li>
+          <li><strong>Rank family total:</strong> 82 years of continuous family operation.</li>
+          <li><strong>2016 to 2019:</strong> Michael Wirz and the original 5-person ownership group purchase the building and the rights to the Al's name.</li>
+          <li><strong>2019 to present:</strong> Steward ownership group continues operating the restaurant with the original recipes and counter experience.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="press">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Press &amp; Citations</div>
+      <h2 class="section-title">Where Al's <em>shows up.</em></h2>
+      <p class="section-sub">The credentials a 92-year downtown Green Bay counter ought to have on the homepage. Today most of them live in third-party archives. The new site surfaces them and marks them with structured data.</p>
+    </div>
+
+    <div class="press-grid">
+      <div class="press-card">
+        <div class="press-source">packers.com &middot; Lambeau Dining Guide</div>
+        <h4>Named in the official Green Bay Packers dining guide as a downtown burger stop.</h4>
+        <p>packers.com's Lambeau-area dining guide cites Al's Hamburger Shop directly as a downtown Green Bay burger destination, alongside the gameday-adjacent restaurants on Lombardi Avenue. A near-zero-effort schema-marked landing page can capture that citation as a Packers-fan and tourist funnel.</p>
+        <div class="press-year">Live</div>
+      </div>
+
+      <div class="press-card">
+        <div class="press-source">The Business News &middot; Green Bay</div>
+        <h4>Al's Hamburger Shop 90-year anniversary feature.</h4>
+        <p>The Business News, Green Bay's regional business publication, covered the 90-year anniversary of Al's in 2024, framing it as one of the most enduring restaurant operations in the downtown corridor. The article anchors the heritage funnel and the Award schema for the anniversary milestone.</p>
+        <div class="press-year">2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="downtown" class="downtown">
+  <div class="container downtown-grid">
+    <div>
+      <div class="section-eyebrow">Downtown Green Bay heritage</div>
+      <h2>One block from the bay. <em>Nine decades on the same corner.</em></h2>
+      <p>131 S. Washington Street has been the address since Al Rank opened the counter. The block has cycled through five generations of downtown Green Bay tenants. The bay-front skyline has changed. The CityDeck and the riverwalk arrived. The county courthouse keeps its row of lunch hours.</p>
+      <p><strong>Al's has been on the same block, in the same building, with the same recipe, the entire time.</strong> That is the downtown Green Bay heritage credential, and it is the single most-citable, most-defensible claim a Washington Street counter can make.</p>
+      <p>If you grew up in Green Bay, your parents took you to Al's. If you grew up in De Pere, Allouez, or Howard, you came in on a Friday. The locals know the counter. The tourists are getting better at finding it. Both of those funnels are worth showing structured-data citations.</p>
+    </div>
+    <div class="downtown-vis">
+      <div class="downtown-vis-tag">Downtown Green Bay</div>
+      <div class="downtown-vis-mid">
+        <h3>One block from the bay. <strong>One corner since 1934.</strong></h3>
+        <div class="downtown-vis-rule"></div>
+        <p>South Washington Street has cycled through five generations of downtown tenants. Al's has been on the same block, in the same building, with the same recipe, the entire time.</p>
+      </div>
+      <div class="downtown-vis-base">
+        <div class="downtown-vis-stat">
+          <div class="num">92</div>
+          <div class="lbl">Years on the corner</div>
+        </div>
+        <div class="downtown-vis-stat">
+          <div class="num">131</div>
+          <div class="lbl">S. Washington Street</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gameday" class="gameday">
+  <div class="container gameday-grid">
+    <div class="gameday-content">
+      <div class="section-eyebrow">Packers gameday &middot; Downtown</div>
+      <h2>Walking distance from the downtown hotels. <em>Closer than most</em> of the Lambeau-area diners.</h2>
+      <p>Al's Hamburger Shop sits on South Washington Street in downtown Green Bay, about a five-mile drive from Lambeau Field. The downtown hotels, the CityDeck, the Resch Center, and the Brown County courthouse are all within walking distance.</p>
+      <p>For visitors staying downtown for a Packers home weekend, Al's is the closest 92-year diner counter to the hotel block. The packers.com Lambeau dining guide names Al's as a downtown burger stop alongside the gameday-adjacent restaurants. There is no schema-marked landing page on the current site capturing that downtown Packers-weekend funnel.</p>
+      <div class="gameday-list">
+        <div class="gameday-list-item">131 S. Washington Street, downtown corridor</div>
+        <div class="gameday-list-item">Walking distance from Hyatt, Hilton, Holiday Inn downtown</div>
+        <div class="gameday-list-item">About 5 miles from Lambeau Field</div>
+        <div class="gameday-list-item">Cited in the packers.com Lambeau dining guide</div>
+        <div class="gameday-list-item">Lunch counter open through gameday Sundays</div>
+        <div class="gameday-list-item">Pregame, postgame, weekend tourist crowd</div>
+      </div>
+    </div>
+    <div class="gameday-vis">
+      <div class="gameday-vis-tag">Downtown corridor</div>
+      <div class="gameday-vis-mid">
+        <h3>The downtown counter that's older than half of Lambeau Field.</h3>
+        <div class="gameday-vis-rule"></div>
+        <p>Al's opened in 1934. Lambeau Field opened in 1957. Al's has been on Washington Street for 23 years longer than the stadium that drives downtown Green Bay tourism.</p>
+      </div>
+      <div class="gameday-vis-base">
+        <div class="gameday-vis-stat">
+          <div class="num">5mi</div>
+          <div class="lbl">Drive to Lambeau</div>
+        </div>
+        <div class="gameday-vis-stat">
+          <div class="num">1934</div>
+          <div class="lbl">23 years before the stadium</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="compare">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">The Wisconsin burger lineup</div>
+      <h2 class="section-title">Where Al's <em>sits</em> on the Wisconsin burger map.</h2>
+      <p class="section-sub">Wisconsin has more than one burger story. Solly's owns the Milwaukee butter burger. Kroll's owns the Lambeau-adjacent gameday line. Al's owns the downtown Green Bay corner that pre-dates them both, and that has run on the same recipe since 1934.</p>
+    </div>
+
+    <div class="compare-table">
+      <div class="compare-row head">
+        <div class="compare-cell">Signal</div>
+        <div class="compare-cell als">Al's (1934)</div>
+        <div class="compare-cell">Solly's (1936)</div>
+        <div class="compare-cell">Kroll's West (1936)</div>
+        <div class="compare-cell">Culver's (1984)</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Founded</div>
+        <div class="compare-cell als">1934</div>
+        <div class="compare-cell">1936</div>
+        <div class="compare-cell">1936</div>
+        <div class="compare-cell">1984</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Geography</div>
+        <div class="compare-cell als"><strong>Downtown Green Bay</strong></div>
+        <div class="compare-cell">Milwaukee</div>
+        <div class="compare-cell">Across from Lambeau</div>
+        <div class="compare-cell">Chain</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Original-family operated</div>
+        <div class="compare-cell als">1934 to 2016 (Rank family)</div>
+        <div class="compare-cell">Yes (Sollesnes/Solly family)</div>
+        <div class="compare-cell">Yes (Wier family)</div>
+        <div class="compare-cell">Chain</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Current ownership</div>
+        <div class="compare-cell als">Steward group since 2016</div>
+        <div class="compare-cell">Family</div>
+        <div class="compare-cell">Family</div>
+        <div class="compare-cell">Public chain</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Owns downtown Green Bay burger query</div>
+        <div class="compare-cell als"><strong>Yes</strong></div>
+        <div class="compare-cell">No</div>
+        <div class="compare-cell">No</div>
+        <div class="compare-cell">No</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Owns Wisconsin butter burger query</div>
+        <div class="compare-cell als">No</div>
+        <div class="compare-cell"><strong>Yes</strong></div>
+        <div class="compare-cell">No</div>
+        <div class="compare-cell">No</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell">Cited in packers.com dining guide</div>
+        <div class="compare-cell als"><strong>Yes</strong></div>
+        <div class="compare-cell">No</div>
+        <div class="compare-cell">Yes</div>
+        <div class="compare-cell">No</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit-section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Visit Al's Hamburger Shop</div>
+      <h2 class="section-title">131 S. Washington Street, <em>downtown Green Bay.</em></h2>
+      <p class="section-sub">The same address since 1934. Counter seating, booth seating, walking distance from the downtown hotels. Open through the lunch rush.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-card">
+        <div class="eyebrow-mini">Address</div>
+        <h4>131 S. Washington Street</h4>
+        <p>Green Bay, Wisconsin 54301<br>Downtown corridor, one block from the bay</p>
+        <p style="margin-top: 14px;"><strong>Parking:</strong> Street parking and downtown lots. Walking distance from the Hyatt, the Hilton, the Holiday Inn, the CityDeck, and the Brown County courthouse.</p>
+      </div>
+
+      <div class="visit-card">
+        <div class="eyebrow-mini">Hours</div>
+        <h4>Open through lunch</h4>
+        <ul>
+          <li><strong>Mon to Fri:</strong> Breakfast through lunch counter</li>
+          <li><strong>Sat:</strong> Breakfast through afternoon</li>
+          <li><strong>Gameday Sundays:</strong> Pregame counter</li>
+        </ul>
+        <p style="margin-top: 14px;"><em>Final hours confirmed on production launch.</em></p>
+      </div>
+
+      <div class="visit-card">
+        <div class="eyebrow-mini">First Visit</div>
+        <h4>What to order</h4>
+        <p>The Original Al's single, with grilled onions if you want the standard counter line. Add a side of fries or rings. If the soup is on the board, ask what is on this morning. Most regulars order the same thing on the second visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">What Green Bay says</div>
+      <h2 class="section-title">Three generations of <em>downtown regulars.</em></h2>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi">
+        <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="testi-quote">[Testimonial placeholder &middot; Downtown Green Bay regular, the original single-with-onions order. Real review to be added from Google with permission.]</div>
+        <div class="testi-author"><strong>[Name]</strong>Green Bay, WI</div>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="testi-quote">[Testimonial placeholder &middot; Packers-weekend visitor, downtown hotel stay, walked over from the Hyatt. Real review to be added from Tripadvisor with permission.]</div>
+        <div class="testi-author"><strong>[Name]</strong>[City], [State]</div>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="testi-quote">[Testimonial placeholder &middot; Multi-generation Green Bay family customer, breakfast counter standing order. Real review to be added with permission.]</div>
+        <div class="testi-author"><strong>[Name]</strong>Green Bay, WI</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="container">
+    <h2>Ninety-two years of downtown Green Bay's <em>original burger.</em></h2>
+    <p>Al Rank opened the counter in 1934. The Rank family ran it for 82 years. The current steward group has kept the original recipes, the same Washington Street address, and the counter experience intact. Walking distance from the downtown hotels.</p>
+    <div class="final-actions">
+      <a href="#visit" class="cta-btn">Plan Your Visit</a>
+      <a href="#menu" class="cta-btn alt">See the Menu</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><em>Al's</em> Hamburger Shop</div>
+        <div class="foot-est">DOWNTOWN GREEN BAY &middot; EST 1934 &middot; WASHINGTON STREET</div>
+        <p style="font-size: 14px; line-height: 1.65;">Downtown Green Bay's original burger counter. Founded by Al Rank in 1934, operated by the Rank family for 82 years, stewarded by the current ownership group since 2016. Original recipes, original counter, same 131 S. Washington Street address.</p>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <ul>
+          <li>131 S. Washington Street</li>
+          <li>Green Bay, WI 54301</li>
+          <li>Downtown corridor</li>
+          <li><br></li>
+          <li>Open through lunch</li>
+          <li>Counter and booth seating</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Menu</h5>
+        <ul>
+          <li><a href="#menu">The Original Al's</a></li>
+          <li><a href="#menu">Cheeseburger</a></li>
+          <li><a href="#menu">Breakfast Plate</a></li>
+          <li><a href="#menu">Chili Dog</a></li>
+          <li><a href="#menu">Soups &amp; Sandwiches</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>The Counter</h5>
+        <ul>
+          <li><a href="#al-rank">Al Rank, Founder</a></li>
+          <li><a href="#george">George Rank, 2nd Gen</a></li>
+          <li><a href="#steward">2016 Stewardship</a></li>
+          <li><a href="#gameday">Packers Gameday</a></li>
+          <li><a href="#visit">Plan a Visit</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>&copy; 2026 Al's Hamburger Shop. Founded by Al Rank in 1934. Operated 1934 to 2016 by the Rank family. Stewarded since 2016 by the Al's Hamburger Shop ownership group.</div>
+      <div>Demo by AG1 Consulting &middot; andrei170.github.io/als-hamburger-demo/</div>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Restaurant",
+      "@id": "https://alshamburgergb.com/#restaurant",
+      "name": "Al's Hamburger Shop",
+      "alternateName": "Al's",
+      "url": "https://alshamburgergb.com/",
+      "description": "Downtown Green Bay's original burger counter, founded by Al Rank in 1934 and operated by the Rank family for 82 years. Stewarded by the current ownership group since 2016 with original recipes and the same Washington Street address.",
+      "servesCuisine": ["American", "Burgers", "Diner", "Breakfast"],
+      "priceRange": "$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "131 S. Washington Street",
+        "addressLocality": "Green Bay",
+        "addressRegion": "WI",
+        "postalCode": "54301",
+        "addressCountry": "US"
+      },
+      "foundingDate": "1934",
+      "founder": { "@id": "https://alshamburgergb.com/#al-rank" },
+      "award": "90-year anniversary milestone, covered by The Business News, Green Bay (2024)"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://alshamburgergb.com/#localbusiness",
+      "name": "Al's Hamburger Shop",
+      "image": "https://alshamburgergb.com/og.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "131 S. Washington Street",
+        "addressLocality": "Green Bay",
+        "addressRegion": "WI",
+        "postalCode": "54301",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 44.5128,
+        "longitude": -88.0144
+      },
+      "url": "https://alshamburgergb.com/",
+      "priceRange": "$"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://alshamburgergb.com/#organization",
+      "name": "Al's Hamburger Shop",
+      "foundingDate": "1934",
+      "founder": { "@id": "https://alshamburgergb.com/#al-rank" },
+      "url": "https://alshamburgergb.com/",
+      "description": "Founded 1934 by Al Rank. Operated by the Rank family 1934 to 2016. Stewarded by the current ownership group since 2016."
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alshamburgergb.com/#place",
+      "name": "131 S. Washington Street, Green Bay",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "131 S. Washington Street",
+        "addressLocality": "Green Bay",
+        "addressRegion": "WI",
+        "postalCode": "54301",
+        "addressCountry": "US"
+      },
+      "description": "Downtown Green Bay address of Al's Hamburger Shop since 1934."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://alshamburgergb.com/#al-rank",
+      "name": "Al Rank",
+      "jobTitle": "Founder, Al's Hamburger Shop",
+      "description": "Founder of Al's Hamburger Shop. Opened the original counter at 131 S. Washington Street, downtown Green Bay, in 1934.",
+      "worksFor": { "@id": "https://alshamburgergb.com/#organization" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://alshamburgergb.com/#george-rank",
+      "name": "George Rank",
+      "jobTitle": "Second-generation operator, Al's Hamburger Shop",
+      "description": "Son of founder Al Rank. Took over operation of Al's Hamburger Shop in 1960. Operated the restaurant through 2016.",
+      "parent": { "@id": "https://alshamburgergb.com/#al-rank" },
+      "worksFor": { "@id": "https://alshamburgergb.com/#organization" }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alshamburgergb.com/#anniversary-award",
+      "name": "90-year anniversary feature, The Business News",
+      "about": { "@id": "https://alshamburgergb.com/#restaurant" },
+      "datePublished": "2024",
+      "publisher": "The Business News, Green Bay"
+    }
+  ]
+}
+</script>
+
+</body>
+</html>

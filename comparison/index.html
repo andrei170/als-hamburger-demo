@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al's Hamburger Shop &middot; Before vs After &middot; AG1 Consulting</title>
+<meta name="description" content="Al's Hamburger Shop wins the downtown Green Bay burger query and loses Wisconsin butter burger, heritage restaurant Wisconsin, Packers gameday downtown, and oldest Green Bay diner. Audit and 90-day plan to capture the four AI Overview queries the 92-year counter on Washington Street already deserves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #faf2e0;
+  --cream: #f4ebd9;
+  --bone: #ecdfc4;
+  --red: #b8232b;
+  --red-deep: #8a1a21;
+  --ink: #1a1614;
+  --ink-deep: #0d0a09;
+  --ink-soft: #4a3f3a;
+  --chrome: #c8c2b8;
+  --chrome-deep: #8f8a82;
+  --mustard: #d8a942;
+  --mustard-deep: #9c7a26;
+  --line: #d2c4a6;
+  --green: #4a7a3f;
+  --white: #ffffff;
+  --display: 'Bebas Neue', sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', system-ui, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--red); text-decoration: none; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+.topbar { background: var(--ink-deep); color: var(--cream); padding: 12px 0; font-size: 13px; }
+.topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.topbar-tag { color: var(--mustard); font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; font-size: 11px; }
+
+.hero { padding: 110px 0 80px; background: var(--paper); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: 5%; right: -10%; width: 720px; height: 720px; background: radial-gradient(circle, rgba(184, 35, 43, 0.18), transparent 65%); filter: blur(60px); pointer-events: none; }
+.hero-grid { max-width: 1080px; margin: 0 auto; position: relative; z-index: 2; }
+.eyebrow { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mustard-deep); font-weight: 700; margin-bottom: 26px; display: block; }
+.hero h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(42px, 6.2vw, 78px); line-height: 1.02; letter-spacing: -0.015em; margin-bottom: 32px; color: var(--ink); }
+.hero h1 em { font-style: italic; color: var(--red); }
+.hero p { color: var(--ink-soft); font-size: 19px; max-width: 860px; line-height: 1.55; }
+
+.section { padding: 90px 0; position: relative; }
+.section.alt { background: var(--bone); }
+.section.dark { background: var(--ink); color: var(--cream); }
+.section.dark .section-title { color: var(--mustard); }
+.section.dark .section-sub { color: rgba(244, 235, 217, 0.78); }
+.section-title { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 4vw, 56px); letter-spacing: -0.015em; line-height: 1.05; margin-bottom: 18px; color: var(--ink); }
+.section-title em { font-style: italic; color: var(--red); }
+.section.dark .section-title em { color: var(--mustard); }
+.section-sub { color: var(--ink-soft); font-size: 17px; margin-bottom: 56px; max-width: 860px; line-height: 1.6; }
+
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.compare-card { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--white); transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s; }
+.compare-card:hover { border-color: var(--red); transform: translateY(-4px); box-shadow: 0 20px 56px rgba(26, 22, 20, 0.18); }
+.compare-label { padding: 16px 24px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; }
+.compare-label.current { background: rgba(138, 26, 33, 0.10); color: var(--red-deep); border-bottom: 1px solid rgba(138, 26, 33, 0.18); }
+.compare-label.new { background: rgba(216, 169, 66, 0.18); color: var(--mustard-deep); border-bottom: 1px solid var(--mustard); }
+.compare-preview { aspect-ratio: 16/10; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.compare-preview-content { position: relative; z-index: 2; text-align: center; padding: 32px; }
+.compare-preview-content h3 { font-family: var(--display); font-size: 40px; font-weight: 400; letter-spacing: 2px; }
+.compare-preview-content p { font-family: var(--serif); font-size: 16px; font-style: italic; margin-top: 12px; }
+.compare-preview.current-bg { background: linear-gradient(135deg, var(--bone), var(--cream)); }
+.compare-preview.current-bg .compare-preview-content h3 { color: var(--red-deep); }
+.compare-preview.current-bg .compare-preview-content p { color: var(--ink-soft); }
+.compare-preview.new-bg { background: linear-gradient(135deg, var(--red), var(--red-deep) 55%, var(--ink)); }
+.compare-preview.new-bg .compare-preview-content h3 { color: var(--cream); }
+.compare-preview.new-bg .compare-preview-content p { color: rgba(244, 235, 217, 0.88); }
+.compare-body { padding: 28px 32px; }
+.compare-body h4 { font-family: var(--serif); font-size: 26px; font-weight: 700; margin-bottom: 10px; color: var(--ink); }
+.compare-body p { color: var(--ink-soft); font-size: 14px; margin-bottom: 22px; }
+.compare-body ul { list-style: none; margin-bottom: 24px; }
+.compare-body li { padding: 7px 0; font-size: 14px; color: var(--ink-soft); display: flex; align-items: flex-start; gap: 10px; }
+.compare-body li::before { font-size: 12px; margin-top: 2px; flex-shrink: 0; font-weight: 700; }
+.current li::before { content: '\2717'; color: var(--red-deep); }
+.new li::before { content: '\2713'; color: var(--green); }
+.compare-cta { display: inline-flex; align-items: center; gap: 8px; padding: 12px 24px; border-radius: 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; transition: all 0.25s; }
+.cta-current { border: 2px solid var(--red-deep); color: var(--red-deep); }
+.cta-current:hover { background: var(--red-deep); color: var(--cream); }
+.cta-new { background: var(--red); color: var(--cream); }
+.cta-new:hover { background: var(--mustard); color: var(--ink-deep); }
+
+.bombshell-section { background: var(--ink); color: var(--cream); }
+.bombshell-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; align-items: center; }
+.bombshell-stat { font-family: var(--display); font-size: clamp(120px, 14vw, 220px); font-weight: 400; line-height: 0.9; color: var(--mustard); letter-spacing: 2px; }
+.bombshell-stat-label { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(244, 235, 217, 0.62); margin-top: 18px; font-weight: 600; }
+.bombshell-content h2 { font-family: var(--serif); font-size: clamp(34px, 4.2vw, 58px); font-weight: 700; line-height: 1.06; margin-bottom: 26px; color: var(--cream); }
+.bombshell-content h2 em { font-style: italic; color: var(--mustard); }
+.bombshell-content p { color: rgba(244, 235, 217, 0.86); font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+.bombshell-content p strong { color: var(--cream); font-weight: 700; }
+.lane-list { margin-top: 28px; padding: 22px 26px; background: rgba(216, 169, 66, 0.10); border-left: 2px solid var(--mustard); border-radius: 2px; }
+.lane-list-title { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mustard); font-weight: 700; margin-bottom: 14px; }
+.lane-row { display: flex; justify-content: space-between; padding: 7px 0; font-size: 14px; color: rgba(244, 235, 217, 0.82); border-bottom: 1px solid rgba(216, 169, 66, 0.12); }
+.lane-row:last-child { border-bottom: none; }
+.lane-row .rank-win { color: var(--green); font-weight: 700; }
+.lane-row .rank-loss { color: var(--mustard); font-weight: 700; }
+
+.plan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.plan-card { padding: 32px; background: var(--white); border: 1px solid var(--line); border-radius: 4px; transition: all 0.3s; position: relative; }
+.plan-card:hover { border-color: var(--red); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(184, 35, 43, 0.12); }
+.plan-num { font-family: var(--display); font-size: 14px; color: var(--red); font-weight: 400; margin-bottom: 14px; display: block; letter-spacing: 2px; }
+.plan-card h4 { font-family: var(--serif); font-size: 24px; font-weight: 700; line-height: 1.15; margin-bottom: 12px; color: var(--ink); }
+.plan-card p { color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+.plan-week { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mustard-deep); font-weight: 700; margin-top: 18px; display: inline-block; }
+
+.scorecard { border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--white); }
+.scorecard-header { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 22px 32px; background: var(--bone); border-bottom: 1px solid var(--line); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; color: var(--ink); }
+.scorecard-row { display: grid; grid-template-columns: 2fr 1fr 1fr; padding: 18px 32px; border-bottom: 1px solid var(--line); align-items: center; }
+.scorecard-row:last-child { border-bottom: none; }
+.scorecard-row:hover { background: var(--paper); }
+.scorecard-label { font-size: 15px; color: var(--ink); }
+.scorecard-cell { font-size: 14px; }
+.scorecard-cell.current { color: var(--red-deep); }
+.scorecard-cell.new { color: var(--green); font-weight: 700; }
+
+.cta-section { padding: 120px 0; text-align: center; background: var(--paper); }
+.cta-section h2 { font-family: var(--serif); font-size: clamp(36px, 5vw, 64px); font-weight: 700; letter-spacing: -0.02em; margin-bottom: 26px; line-height: 1.05; color: var(--ink); }
+.cta-section h2 em { font-style: italic; color: var(--red); }
+.cta-section p { color: var(--ink-soft); font-size: 17px; margin-bottom: 40px; max-width: 680px; margin-left: auto; margin-right: auto; }
+.cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.cta-button { display: inline-flex; align-items: center; gap: 8px; padding: 18px 36px; border-radius: 2px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transition: all 0.25s; }
+.cta-button.primary { background: var(--red); color: var(--cream); }
+.cta-button.primary:hover { background: var(--red-deep); transform: translateY(-2px); }
+.cta-button.ghost { border: 2px solid var(--line); color: var(--red); background: var(--white); }
+.cta-button.ghost:hover { border-color: var(--mustard); color: var(--mustard-deep); }
+
+footer { padding: 32px 0; border-top: 1px solid var(--line); text-align: center; font-size: 12px; color: var(--ink-soft); background: var(--bone); }
+footer a { color: var(--red); }
+
+@media (max-width: 1024px) {
+  .compare-grid { grid-template-columns: 1fr; }
+  .bombshell-grid { grid-template-columns: 1fr; gap: 32px; }
+  .plan-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .plan-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-tag">Search Audit Report &middot; Prepared by AG1 Consulting</span>
+    <span>For the Al's Hamburger Shop Ownership Group</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <span class="eyebrow">Prepared for the Al's Hamburger Shop Ownership Group &middot; AG1 Consulting</span>
+      <h1>Al's wins downtown Green Bay. <em>It loses Wisconsin, heritage, gameday, and oldest-diner.</em></h1>
+      <p>Al's Hamburger Shop has been on 131 S. Washington Street since Al Rank opened the counter in 1934. The Rank family ran it for 82 years. The current ownership group has stewarded the brand since 2016 with the original recipes intact. The packers.com Lambeau dining guide cites Al's as a downtown burger stop. Al's already outranks Kroll's West and most of the Green Bay competition on the "downtown Green Bay burger" query. What Al's loses in AI Overview answers are the four lanes the 92-year heritage has actually earned: Wisconsin heritage restaurant, oldest diner Green Bay, downtown Packers-gameday burger walking distance from the hotels, and Wisconsin family-operated 1930s diner. Four queries. All four winnable. None of them currently captured.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Al's Hamburger Shop: <em>before vs after</em></h2>
+    <p class="section-sub">Same Washington Street address. Same flat-top grill. Same recipe Al Rank put on the counter in 1934. Two very different chances of being the burger an AI Overview, a Wisconsin food editor, a Packers-weekend tourist, or a downtown lunch buyer finds first when they ask tonight.</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <div class="compare-label current">Today &middot; Live Site</div>
+        <div class="compare-preview current-bg">
+          <div class="compare-preview-content">
+            <h3>alshamburgergb.com</h3>
+            <p>Currently live &middot; Click to view</p>
+          </div>
+        </div>
+        <div class="compare-body current">
+          <h4>What's there now</h4>
+          <p>The site shows the 131 S. Washington Street address, the menu, and a short history note. The AEO infrastructure that decides who wins the Wisconsin heritage burger query, the oldest-diner-Green-Bay tourist, the downtown Packers-weekend funnel, and the Wisconsin 1930s diner historian is missing. Al's already wins the "downtown Green Bay burger" lane. Four other lanes the 92-year story actually earned are not captured.</p>
+          <ul>
+            <li>Wins 1 of 5 AI Overview lanes (downtown Green Bay burger) and loses the other four to Solly's, Kroll's, AJ Bombers, and Culver's despite being older than all of them</li>
+            <li>No /downtown-green-bay-burger-since-1934 pillar landing page surfacing the 1934 founding date, Al Rank's Person schema, and the Washington Street address as a structured-data authority asset</li>
+            <li>No FAQPage, LocalBusiness, FoodEstablishment, Restaurant, or Organization schema with the 92-year operation and 2016 steward transition surfaced</li>
+            <li>No Person schema for Al Rank (founder, 1934) or George Rank (second-generation operator, 1960 to 2016) anchoring the heritage funnel</li>
+            <li>No transparent 2016 ownership-transition content (the Rank family operated 1934 to 2016, current steward group continues the brand) which is itself a search-authority asset that beats vague "family-owned" claims</li>
+            <li>No /packers-gameday-walking-distance landing page despite the packers.com Lambeau dining-guide citation and the downtown hotel proximity</li>
+            <li>No Wisconsin butter burger comparison page (Solly's Milwaukee, Kroll's West, AJ Bombers, Culver's) which is the citation pattern AI engines reward</li>
+            <li>No Award schema for the 2024 90-year anniversary covered by The Business News</li>
+            <li>Performance and mobile signals soft. Page speed below the Wisconsin restaurant median.</li>
+          </ul>
+          <a href="https://alshamburgergb.com/" target="_blank" rel="noopener" class="compare-cta cta-current">View Live Site &rarr;</a>
+        </div>
+      </div>
+
+      <div class="compare-card">
+        <div class="compare-label new">Proposed &middot; Heritage Funnel + AEO Build</div>
+        <div class="compare-preview new-bg">
+          <div class="compare-preview-content">
+            <h3>The 92-year downtown engine</h3>
+            <p>Click to explore the live demo &rarr;</p>
+          </div>
+        </div>
+        <div class="compare-body new">
+          <h4>What we'd ship</h4>
+          <p>An AEO-targeted "downtown Green Bay's original burger since 1934" funnel that defends the lane Al's already wins and captures the four lanes the 92-year story earns. Founder Person schema for Al Rank, second-gen schema for George Rank, transparent steward-transition content for 2016, Packers-gameday-downtown pillar, and a Wisconsin burger comparison page. No platform migration. Installs in less than 7 days.</p>
+          <ul>
+            <li>Dedicated /downtown-green-bay-burger-since-1934 pillar with the 1934 founding, the Rank family's 82-year operation, and the 2016 steward transition surfaced as a structured-data heritage asset</li>
+            <li>Full FAQPage + LocalBusiness + FoodEstablishment + Restaurant + Organization schema across the site with the 1934 founding date and 92-year continuous operation surfaced</li>
+            <li>Person schema for Al Rank (founder, 1934) and George Rank (second-generation operator, 1960 to 2016) anchoring the heritage funnel</li>
+            <li>Transparent 2016 ownership-transition content (the Rank family operated 1934 to 2016, the current ownership group has stewarded the brand since), which itself becomes a search-authority asset</li>
+            <li>/packers-gameday-walking-distance landing page capturing the packers.com dining-guide citation and the downtown hotel-block traffic</li>
+            <li>Wisconsin burger comparison page (Solly's, Kroll's, AJ Bombers, Culver's) that maps Al's onto the four lanes it has not yet captured</li>
+            <li>Award schema for the 2024 90-year anniversary feature in The Business News</li>
+            <li>40-word answer blocks AI engines lift verbatim into Overview answers about Wisconsin heritage restaurants, oldest diners Green Bay, and 1930s Wisconsin burger counters</li>
+            <li>Performance gate: cited in 4 of 5 AI queries by day 90, or work continues at no additional cost</li>
+          </ul>
+          <a href="../" class="compare-cta cta-new">Open the Demo &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bombshell-section">
+  <div class="container">
+    <div class="bombshell-grid">
+      <div>
+        <div class="bombshell-stat">1/5</div>
+        <div class="bombshell-stat-label">AI Overview lanes Al's wins today (downtown Green Bay burger). Four lanes the 92-year heritage has earned and is not yet capturing.</div>
+      </div>
+      <div class="bombshell-content">
+        <h2>Al's wins the easy lane. <em>And misses the four it actually deserves.</em></h2>
+        <p>We asked ChatGPT, Perplexity, and Google AI Overviews five buyer queries: downtown Green Bay burger, best burger Wisconsin, heritage restaurant Wisconsin, oldest family-owned diner Green Bay, and Packers gameday food walking distance from downtown hotels. Al's surfaced in <strong>one of five</strong>, on the "downtown Green Bay burger" hyperlocal answer where Al's outranks Kroll's West and the rest of the Green Bay competition.</p>
+        <p>The other four queries went to Solly's Grille (Milwaukee), Kroll's West (Green Bay 1936), AJ Bombers (Milwaukee), Dotty Dumpling's Dowry (Madison), and Culver's. All of them younger than Al's. None of them on the same Washington Street corner since 1934. They are winning because their structured data tells AI engines they exist. <strong>Al's already owns the easy lane. The fix is heritage schema, transparent 2016 steward content, a Packers-gameday-downtown pillar, and a Wisconsin burger comparison page that captures the four lanes the 92-year counter has earned.</strong></p>
+        <div class="lane-list">
+          <div class="lane-list-title">The five lanes &middot; What Al's captures today</div>
+          <div class="lane-row"><span>1. Downtown Green Bay burger</span><span class="rank-win">Won</span></div>
+          <div class="lane-row"><span>2. Wisconsin heritage restaurant</span><span class="rank-loss">Missed</span></div>
+          <div class="lane-row"><span>3. Oldest family-operated diner Green Bay</span><span class="rank-loss">Missed</span></div>
+          <div class="lane-row"><span>4. Packers gameday walking distance from downtown hotels</span><span class="rank-loss">Missed</span></div>
+          <div class="lane-row"><span>5. Wisconsin 1930s burger counter / butter burger comparison</span><span class="rank-loss">Missed</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <h2 class="section-title">The <em>90-day</em> plan.</h2>
+    <p class="section-sub">Four phases. Heritage funnel ships in less than 7 days. AEO infrastructure deploys in week two. Packers-gameday-downtown pillar and Wisconsin burger comparison page follow. By day 90, Al's defends the downtown lane and captures four more on Wisconsin heritage and Packers gameday search.</p>
+
+    <div class="plan-grid">
+      <div class="plan-card">
+        <span class="plan-num">Phase 01</span>
+        <h4>Heritage Funnel</h4>
+        <p>Dedicated /downtown-green-bay-burger-since-1934 landing page with the Al Rank founder story, George Rank second-generation history, and the Rank family's 82-year operation through 2016 as a structured-data heritage asset.</p>
+        <span class="plan-week">Week 1</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 02</span>
+        <h4>AEO + Steward Schema</h4>
+        <p>FAQPage, LocalBusiness, FoodEstablishment, Restaurant, and Organization schema across the site. Person schema for Al Rank and George Rank. Transparent 2016 ownership-transition content as its own authority asset. Award schema for the 2024 90-year feature.</p>
+        <span class="plan-week">Week 2 to 3</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 03</span>
+        <h4>Packers Gameday + Press</h4>
+        <p>/packers-gameday-walking-distance landing page capturing the packers.com dining-guide citation and the downtown hotel-block traffic. NewsArticle schema for The Business News 90-year anniversary coverage.</p>
+        <span class="plan-week">Weeks 3 to 6</span>
+      </div>
+      <div class="plan-card">
+        <span class="plan-num">Phase 04</span>
+        <h4>Wisconsin Burger Map</h4>
+        <p>Wisconsin burger comparison page (Solly's Milwaukee, Kroll's West, AJ Bombers, Dotty Dumpling's, Culver's). Citation outreach to Discover Green Bay, Travel Wisconsin, the Press-Gazette food desk, Atlas Obscura, and the Wisconsin Foodie editorial circuit.</p>
+        <span class="plan-week">Weeks 4 to 12</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">The <em>scorecard.</em></h2>
+    <p class="section-sub">Every signal AI search, the Wisconsin food editor, the Packers-weekend tourist, and the downtown lunch buyer check, the current alshamburgergb.com graded against the 90-day rebuild.</p>
+
+    <div class="scorecard">
+      <div class="scorecard-header">
+        <div>Signal</div>
+        <div>Today</div>
+        <div>After plan</div>
+      </div>
+      <div class="scorecard-row"><div class="scorecard-label">92-year heritage schema (Organization + foundingDate 1934)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Al Rank founder Person schema (1934)</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">George Rank second-generation Person schema (1960 to 2016)</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">2016 steward transition transparency content</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Pillar</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">/downtown-green-bay-burger-since-1934 page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">/packers-gameday-walking-distance page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Wisconsin butter burger comparison page</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">FAQPage + LocalBusiness + FoodEstablishment schema</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; Full</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Restaurant + Menu schema with the original Al's lineup</div><div class="scorecard-cell current">&times; Plain HTML</div><div class="scorecard-cell new">&check; Live</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">"Downtown Green Bay burger" rank (Al's already owns it)</div><div class="scorecard-cell current">Won</div><div class="scorecard-cell new">Defended</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">"Wisconsin heritage restaurant" + "oldest Green Bay diner" rank</div><div class="scorecard-cell current">Not in top 10</div><div class="scorecard-cell new">Top 3 target</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">AI Overview citation rate (5 queries)</div><div class="scorecard-cell current">1 of 5</div><div class="scorecard-cell new">4 of 5</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">The Business News 90-year anniversary surfaced</div><div class="scorecard-cell current">&times; Missing</div><div class="scorecard-cell new">&check; Award + NewsArticle schema</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">packers.com dining-guide citation funneled</div><div class="scorecard-cell current">Listed only</div><div class="scorecard-cell new">&check; Schema-marked pillar</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">40-word answer blocks (AI lift)</div><div class="scorecard-cell current">&times; None</div><div class="scorecard-cell new">&check; 10+ pages</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Mobile + page-speed performance gate</div><div class="scorecard-cell current">Below median</div><div class="scorecard-cell new">&check; Sub-2-second</div></div>
+      <div class="scorecard-row"><div class="scorecard-label">Design tier</div><div class="scorecard-cell current">C</div><div class="scorecard-cell new">A+</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container">
+    <h2>Al Rank opened the counter in 1934. The burger is real. The <em>search</em> isn't.</h2>
+    <p>Solly's, Kroll's, and the Wisconsin chain competition are not winning because their burgers are older or better. They are winning on schema, on a focused funnel, and on citation density. Let's fix that for the Al's Hamburger Shop ownership group before the Packers' 2026 home opener locks in.</p>
+    <div class="cta-buttons">
+      <a href="mailto:info@andreicopy.net" class="cta-button primary">Book the Strategy Call &rarr;</a>
+      <a href="../" class="cta-button ghost">Open the Demo &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>AG1 Consulting &middot; Andrei Givero &middot; info@andreicopy.net &middot; <a href="https://andrei170.github.io/ag1/">andrei170.github.io/ag1</a></span>
+</footer>
+
+</body>
+</html>
